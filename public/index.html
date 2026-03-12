@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ficha de Avaliação Podológica</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Ficha de Avaliação Podológica</h1>
+<h3>Profissional: Elaine Souza</h3>
+
+<form id="form">
+
+<h2>Dados do Paciente</h2>
+
+<label>Nome</label>
+<input type="text" id="nome">
+
+<label>Endereço</label>
+<input type="text" id="endereco">
+
+<label>Telefone</label>
+<input type="text" id="telefone">
+
+<label>Data de Nascimento</label>
+<input type="date" id="nascimento">
+
+<label>CEP</label>
+<input type="text" id="cep">
+
+<label>Profissão</label>
+<input type="text" id="profissao">
+
+<label>Pratica esporte?</label>
+<div class="linha">
+<label><input type="radio" name="esporte" value="Sim"> Sim</label>
+<label><input type="radio" name="esporte" value="Não"> Não</label>
+</div>
+
+<h2>Trabalha</h2>
+
+<div class="linha">
+<label><input type="checkbox"> Em pé</label>
+<label><input type="checkbox"> Sentado</label>
+<label><input type="checkbox"> Andando</label>
+</div>
+
+<h2>Dominância</h2>
+
+<div class="linha">
+<label><input type="radio" name="mao"> Destro</label>
+<label><input type="radio" name="mao"> Canhoto</label>
+</div>
+
+<h2>Cirurgia anterior no pé</h2>
+
+<div class="linha">
+<label><input type="radio"> Sim</label>
+<label><input type="radio"> Não</label>
+</div>
+
+<label>Usa medicamento? Qual?</label>
+<input type="text" id="medicamento">
+
+<h2>Patologias</h2>
+
+<div class="grid">
+
+<label><input type="checkbox"> Diabetes</label>
+<label><input type="checkbox"> Hipertensão</label>
+<label><input type="checkbox"> Cardiaco</label>
+<label><input type="checkbox"> Anidrose</label>
+<label><input type="checkbox"> Bromidrose</label>
+<label><input type="checkbox"> Pé Cavo</label>
+<label><input type="checkbox"> Pé Plano</label>
+<label><input type="checkbox"> Pé Equino</label>
+<label><input type="checkbox"> Onicogrifose</label>
+<label><input type="checkbox"> Halux Valgus D-E</label>
+<label><input type="checkbox"> Halux Varo D-E</label>
+<label><input type="checkbox"> Onicocriptose</label>
+<label><input type="checkbox"> Calo Dorsal</label>
+<label><input type="checkbox"> Calo de Milet</label>
+<label><input type="checkbox"> Calo Subungueal</label>
+<label><input type="checkbox"> Calo Periungueal</label>
+<label><input type="checkbox"> Calo Interdigital</label>
+<label><input type="checkbox"> Onicofose</label>
+<label><input type="checkbox"> Calo Duro</label>
+<label><input type="checkbox"> Calo Mole</label>
+<label><input type="checkbox"> Calo Miliar</label>
+<label><input type="checkbox"> Calo Vascular</label>
+<label><input type="checkbox"> Calo Neuro Vascular</label>
+<label><input type="checkbox"> Calosidade</label>
+<label><input type="checkbox"> Onicomicose</label>
+
+</div>
+
+<h2>Assinatura do Paciente</h2>
+
+<canvas id="assinatura"></canvas>
+
+<br>
+
+<button type="submit">Salvar Ficha</button>
+
+</form>
+
+<p class="profissional">Profissional responsável: Elaine Souza</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
